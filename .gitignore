@@ -1,0 +1,9 @@
+/bin/
+.classpath
+/resources/application/AUTOMATIVE_APP_1.xml
+/resources/application/AUTOMATIVE_APP_2.xml
+/resources/application/AUTOMATIVE_APP_2.1.xml
+/resources/application/INDUSTRIAL_APP.xml
+/resources/architecture/AUTOMATIVE.xml
+/resources/architecture/AUTOMATIVE_2.xml
+/resources/architecture/INDUSTRIAL.xml

@@ -1,0 +1,208 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Applications>
+	
+	<AVBApplication name="T1">
+		<Mode>A</Mode>
+		<AVBClass>CLASS_A</AVBClass>
+		<PayloadSize>1500</PayloadSize>
+		<NoOfFrames>1</NoOfFrames>
+		<Interval>100</Interval>
+		<Source name="ES4"></Source>
+		<Destinations>
+			<Dest name="ES1"></Dest>
+		</Destinations>
+	</AVBApplication>
+
+	<AVBApplication name="T2">
+		<AVBClass>CLASS_A</AVBClass>
+		<Mode>A</Mode>
+		<PayloadSize>490</PayloadSize>
+		<NoOfFrames>1</NoOfFrames>
+		<Interval>100</Interval>
+		<Source name="ES5"></Source>
+		<Destinations>
+			<Dest name="ES1"></Dest>
+		</Destinations>
+	</AVBApplication>
+	
+	<AVBApplication name="T3">
+		<Mode>A</Mode>
+		<AVBClass>CLASS_A</AVBClass>
+		<PayloadSize>42</PayloadSize>
+		<NoOfFrames>1</NoOfFrames>
+		<Interval>1000</Interval>
+		<Source name="ES10"></Source>
+		<Destinations>	
+			<Dest name="ES1"></Dest>
+		</Destinations>
+	</AVBApplication>
+	
+	<AVBApplication name="T4">
+		<Mode>A</Mode>
+		<AVBClass>CLASS_A</AVBClass>
+		<PayloadSize>490</PayloadSize>
+		<NoOfFrames>1</NoOfFrames>
+		<Interval>100</Interval>
+		<Source name="ES11"></Source>
+		<Destinations>
+			<Dest name="ES1"></Dest>
+		</Destinations>
+	</AVBApplication>
+	
+	<AVBApplication name="T5">
+		<Mode>A</Mode>
+		<AVBClass>CLASS_A</AVBClass>
+		<PayloadSize>42</PayloadSize>
+		<NoOfFrames>1</NoOfFrames>
+		<Interval>1000</Interval>
+		<Source name="ES17"></Source>
+		<Destinations>
+			<Dest name="ES1"></Dest>
+		</Destinations>
+	</AVBApplication>
+	
+	<AVBApplication name="T6">
+		<Mode>A</Mode>
+		<AVBClass>CLASS_A</AVBClass>
+		<PayloadSize>490</PayloadSize>
+		<NoOfFrames>1</NoOfFrames>
+		<Interval>100</Interval>
+		<Source name="ES18"></Source>
+		<Destinations>
+			<Dest name="ES1"></Dest>
+		</Destinations>
+	</AVBApplication>
+
+	<AVBApplication name="T7">
+		<Mode>A</Mode>
+		<AVBClass>CLASS_A</AVBClass>
+		<PayloadSize>490</PayloadSize>
+		<NoOfFrames>1</NoOfFrames>
+		<Interval>100</Interval>
+		<Source name="ES19"></Source>
+		<Destinations>
+			<Dest name="ES1"></Dest>
+		</Destinations>
+	</AVBApplication>
+	
+	<AVBApplication name="T8">
+		<Mode>A</Mode>
+		<AVBClass>CLASS_A</AVBClass>
+		<PayloadSize>234</PayloadSize>
+		<NoOfFrames>1</NoOfFrames>
+		<Interval>100</Interval>
+		<Source name="ES3"></Source>
+		<Destinations>
+			<Dest name="ES7"></Dest>
+		</Destinations>
+	</AVBApplication>
+	
+	<AVBApplication name="T9">
+		<Mode>A</Mode>
+		<AVBClass>CLASS_A</AVBClass>
+		<PayloadSize>234</PayloadSize>
+		<NoOfFrames>1</NoOfFrames>
+		<Interval>100</Interval>
+		<Source name="ES3"></Source>
+		<Destinations>
+			<Dest name="ES13"></Dest>
+		</Destinations>
+	</AVBApplication>
+	
+	<AVBApplication name="T10">
+		<Mode>A</Mode>
+		<AVBClass>CLASS_A</AVBClass>
+		<PayloadSize>234</PayloadSize>
+		<NoOfFrames>1</NoOfFrames>
+		<Interval>100</Interval>
+		<Source name="ES3"></Source>
+		<Destinations>
+			<Dest name="ES21"></Dest>
+		</Destinations>
+	</AVBApplication>
+	
+	<AVBApplication name="T11">
+		<Mode>A</Mode>
+		<AVBClass>CLASS_A</AVBClass>
+		<PayloadSize>1500</PayloadSize>
+		<NoOfFrames>1</NoOfFrames>
+		<Interval>100</Interval>
+		<Source name="ES14"></Source>
+		<Destinations>
+			<Dest name="ES3"></Dest>
+		</Destinations>
+	</AVBApplication>
+	
+	<AVBApplication name="T12">
+		<Mode>A</Mode>
+		<AVBClass>CLASS_A</AVBClass>
+		<PayloadSize>42</PayloadSize>
+		<NoOfFrames>1</NoOfFrames>
+		<Interval>100</Interval>
+		<Source name="ES2"></Source>
+		<Destinations>
+			<Dest name="ES8"></Dest>
+		</Destinations>
+	</AVBApplication>
+
+	<AVBApplication name="T13">
+		<Mode>A</Mode>
+		<AVBClass>CLASS_A</AVBClass>
+		<PayloadSize>42</PayloadSize>
+		<NoOfFrames>1</NoOfFrames>
+		<Interval>100</Interval>
+		<Source name="ES2"></Source>
+		<Destinations>
+			<Dest name="ES15"></Dest>
+		</Destinations>
+	</AVBApplication>
+	
+	<AVBApplication name="T14">
+		<Mode>A</Mode>
+		<AVBClass>CLASS_A</AVBClass>
+		<PayloadSize>42</PayloadSize>
+		<NoOfFrames>1</NoOfFrames>
+		<Interval>100</Interval>
+		<Source name="ES2"></Source>
+		<Destinations>
+			<Dest name="ES22"></Dest>
+		</Destinations>
+	</AVBApplication>
+
+	<AVBApplication name="T15">
+		<Mode>A</Mode>
+		<AVBClass>CLASS_A</AVBClass>
+		<PayloadSize>42</PayloadSize>
+		<NoOfFrames>1</NoOfFrames>
+		<Interval>100</Interval>
+		<Source name="ES1"></Source>
+		<Destinations>
+			<Dest name="ES6"></Dest>
+		</Destinations>
+	</AVBApplication>
+
+	<AVBApplication name="T16">
+		<Mode>A</Mode>
+		<AVBClass>CLASS_A</AVBClass>
+		<PayloadSize>42</PayloadSize>
+		<NoOfFrames>1</NoOfFrames>
+		<Interval>100</Interval>
+		<Source name="ES1"></Source>
+		<Destinations>
+			<Dest name="ES12"></Dest>
+		</Destinations>
+	</AVBApplication>
+
+	<AVBApplication name="T17">
+		<Mode>A</Mode>
+		<AVBClass>CLASS_A</AVBClass>
+		<PayloadSize>42</PayloadSize>
+		<NoOfFrames>1</NoOfFrames>
+		<Interval>100</Interval>
+		<Source name="ES1"></Source>
+		<Destinations>
+			<Dest name="ES20"></Dest>
+		</Destinations>
+	</AVBApplication>
+	
+</Applications>
