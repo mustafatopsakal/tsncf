@@ -64,8 +64,6 @@ public class Main {
 		options.addOption(VERBOSE_ARG, false, "Verbose logging");
 		options.addOption(DISP_ARG, false, "Display output");
 
-		
-
 
 		CommandLineParser parser = new DefaultParser();
 		try {

@@ -110,12 +110,12 @@ public class ModifiedAVBEvaluator implements Evaluator{
 					double totalAllocMbps = allocMap.get(edge) + allocMbps;
 
 					//Abort if edge-capacity exceeded (remember not 100% of the edge is allowed to be reserved)
-					/*if(totalAllocMbps > edge.getRateMbps() * edge.getAllocationCapacity()){
+					if(totalAllocMbps > edge.getRateMbps() * edge.getAllocationCapacity()){
 						if(logger.isDebugEnabled()){
 							logger.debug("Route invalid : edge "+edge+"'s capacity exceeded. "+totalAllocMbps+"/"+(edge.getRateMbps() * edge.getAllocationCapacity())+" Route : "+route);
 						}
 						cost.add(Objective.one, 1);
-					}*/
+					}
 					allocMap.put(edge, totalAllocMbps);
 				}
 			}
